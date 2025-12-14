@@ -1,0 +1,13 @@
+ganache
+
+ganache -m 'ocean student left aspect wedding cabin artwork wasp remain where guilt candy' -f 'https://polygon-mainnet.infura.io/v3/497e05124f0c45a7bf9eef101ae018b4' -u '0x686076D8581CFd6B698F2B16253A612067855e41'
+
+
+
+check balance
+
+yarn check-balance --wallet:0xc48b9E7ce1F53fC79f862eF9CF70822DaeF0643D
+
+send usdt
+
+yarn get-usdt from:0x686076D8581CFd6B698F2B16253A612067855e41 amount:10 wallet:0xc48b9E7ce1F53fC79f862eF9CF70822DaeF0643D  

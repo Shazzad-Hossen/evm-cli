@@ -1,0 +1,17 @@
+{
+  "name": "evm-cli",
+  "version": "1.0.0",
+  "main": "index.js",
+  "author": "Shazzad Hossen",
+  "license": "MIT",
+  "scripts": {
+    "create-wallet": "node create-wallet.js",
+    "get-usdt": "node get-usdt.js",
+    "check-balance": "node check-balance.js",
+    "transfer-usdt": "node transfer-usdt.js"
+  },
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "ethers": "^6.16.0"
+  }
+}
